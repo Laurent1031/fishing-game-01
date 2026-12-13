@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duskwater — a dusk-lake fishing game</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #0c1622;
+    overflow: hidden;
+  }
+  body {
+    display: flex; align-items: center; justify-content: center;
+    background:
+      radial-gradient(120% 90% at 50% 0%, #1d2f45 0%, #0c1622 62%);
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #frame {
+    position: relative;
+    width: min(100vw, calc(100vh * 16 / 9));
+    aspect-ratio: 16 / 9;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+  }
+  canvas {
+    display: block;
+    width: 100%; height: 100%;
+    cursor: crosshair;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+</style>
+</head>
+<body>
+  <div id="frame">
+    <canvas id="game" width="1280" height="720" aria-label="Duskwater fishing game"></canvas>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
